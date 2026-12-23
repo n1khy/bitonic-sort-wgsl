@@ -1,5 +1,5 @@
-import { expect, test, describe, it } from "vitest";
-import { nextPowerOfTwo, calculateBitonicStepCount } from "../src/types";
+import { describe, it, expect } from "vitest";
+import { nextPowerOfTwo, calculateBitonicStepCount } from "../src/types.js";
 
 describe("Bitonic Math Utilities", () => {
   it("computes next power of 2 correctly for boundary cases", () => {

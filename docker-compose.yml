@@ -1,6 +1,0 @@
-services:
-  bitonic-sort-wgsl:
-    build: .
-    container_name: bitonic-sort-wgsl-dev
-    volumes:
-      - .:/app
